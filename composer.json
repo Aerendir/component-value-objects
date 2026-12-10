@@ -18,6 +18,9 @@
         "giggsey/libphonenumber-for-php": "^8.8",
         "moneyphp/money": "^3.3|^4.0"
     },
+    "suggest": {
+        "ext-intl": "To format Money in Twig with MoneyFormatterExtension"
+    },
     "require-dev": {
         "ext-ast": "*",
         "ext-bcmath": "*",
