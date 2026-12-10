@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="7.6.0@4303c7dbbc23efaac3d988707b4acf4d5508a9cc">
+<files psalm-version="7.21.0@1a665f0114bd40cf12ad57a1a82066549d92f1b6">
   <file src="src/Address/Bridge/Symfony/Form/DataTransformer/AddressTransformer.php">
     <MissingTemplateParam>
       <code><![CDATA[DataTransformerInterface]]></code>
+    </MissingTemplateParam>
+  </file>
+  <file src="src/Address/Bridge/Symfony/Form/Type/AddressType.php">
+    <MissingTemplateParam>
+      <code><![CDATA[AddressType]]></code>
     </MissingTemplateParam>
   </file>
   <file src="src/Common/ComplexValueObjectInterface.php">
@@ -30,9 +35,20 @@
       <code><![CDATA[$value]]></code>
     </MissingParamType>
   </file>
+  <file src="src/Ip/Ip.php">
+    <DeprecatedMethod>
+      <code><![CDATA[IPv4::factory($value)]]></code>
+      <code><![CDATA[getDotAddress]]></code>
+    </DeprecatedMethod>
+  </file>
   <file src="src/Money/Bridge/Symfony/Form/DataTransformer/MoneyTransformer.php">
     <MissingTemplateParam>
       <code><![CDATA[DataTransformerInterface]]></code>
+    </MissingTemplateParam>
+  </file>
+  <file src="src/Money/Bridge/Symfony/Form/Type/MoneyType.php">
+    <MissingTemplateParam>
+      <code><![CDATA[MoneyType]]></code>
     </MissingTemplateParam>
   </file>
   <file src="src/Money/Money.php">
@@ -41,11 +57,6 @@
       <code><![CDATA[$other->getBaseAmount()]]></code>
       <code><![CDATA[\strtoupper($currency)]]></code>
     </ArgumentTypeCoercion>
-  </file>
-  <file src="src/Uri/Uri.php">
-    <DocblockTypeContradiction>
-      <code><![CDATA[\gettype($uri)]]></code>
-    </DocblockTypeContradiction>
   </file>
   <file src="src/Vat/VatNumber.php">
     <RedundantCast>
@@ -56,10 +67,5 @@
     <InvalidReturnType>
       <code><![CDATA[never]]></code>
     </InvalidReturnType>
-  </file>
-  <file src="tests/Uri/UriTest.php">
-    <InvalidArgument>
-      <code><![CDATA[$test]]></code>
-    </InvalidArgument>
   </file>
 </files>

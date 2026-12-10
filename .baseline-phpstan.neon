@@ -131,11 +131,6 @@ parameters:
 			path: src/Tax/Tax.php
 
 		-
-			message: "#^Method SerendipityHQ\\\\Component\\\\ValueObjects\\\\Uri\\\\Uri\\:\\:__set\\(\\) has parameter \\$value with no type specified\\.$#"
-			count: 1
-			path: src/Uri/Uri.php
-
-		-
 			message: "#^Method SerendipityHQ\\\\Component\\\\ValueObjects\\\\Vat\\\\VatNumber\\:\\:__set\\(\\) has parameter \\$value with no type specified\\.$#"
 			count: 1
 			path: src/Vat/VatNumber.php
