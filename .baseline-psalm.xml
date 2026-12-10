@@ -42,11 +42,6 @@
       <code><![CDATA[\strtoupper($currency)]]></code>
     </ArgumentTypeCoercion>
   </file>
-  <file src="src/Uri/Uri.php">
-    <DocblockTypeContradiction>
-      <code><![CDATA[\gettype($uri)]]></code>
-    </DocblockTypeContradiction>
-  </file>
   <file src="src/Vat/VatNumber.php">
     <RedundantCast>
       <code><![CDATA[(string) $this->number]]></code>
@@ -56,10 +51,5 @@
     <InvalidReturnType>
       <code><![CDATA[never]]></code>
     </InvalidReturnType>
-  </file>
-  <file src="tests/Uri/UriTest.php">
-    <InvalidArgument>
-      <code><![CDATA[$test]]></code>
-    </InvalidArgument>
   </file>
 </files>
