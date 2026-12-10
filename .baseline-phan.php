@@ -23,6 +23,7 @@ return [
         'src/Currency/Bridge/Doctrine/CurrencyType.php' => ['PhanDeprecatedFunction'],
         'src/Email/Bridge/Doctrine/EmailType.php' => ['PhanDeprecatedFunction'],
         'src/Email/Email.php' => ['PhanDeprecatedFunction'],
+        'src/Ip/Ip.php' => ['PhanDeprecatedFunction'],
         'src/Money/Bridge/Doctrine/MoneyType.php' => ['PhanDeprecatedFunction'],
         'src/Money/Money.php' => ['PhanDeprecatedFunction'],
         'tests/Address/AddressTest.php' => ['PhanRedefinedExtendedClass', 'PhanUndeclaredStaticMethod'],
