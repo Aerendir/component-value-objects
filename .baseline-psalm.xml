@@ -5,6 +5,11 @@
       <code><![CDATA[DataTransformerInterface]]></code>
     </MissingTemplateParam>
   </file>
+  <file src="src/Address/Bridge/Symfony/Form/Type/AddressType.php">
+    <MissingTemplateParam>
+      <code><![CDATA[AddressType]]></code>
+    </MissingTemplateParam>
+  </file>
   <file src="src/Common/ComplexValueObjectInterface.php">
     <MissingReturnType>
       <code><![CDATA[getValueObject]]></code>
@@ -39,6 +44,11 @@
   <file src="src/Money/Bridge/Symfony/Form/DataTransformer/MoneyTransformer.php">
     <MissingTemplateParam>
       <code><![CDATA[DataTransformerInterface]]></code>
+    </MissingTemplateParam>
+  </file>
+  <file src="src/Money/Bridge/Symfony/Form/Type/MoneyType.php">
+    <MissingTemplateParam>
+      <code><![CDATA[MoneyType]]></code>
     </MissingTemplateParam>
   </file>
   <file src="src/Money/Money.php">

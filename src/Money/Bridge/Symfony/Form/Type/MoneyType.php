@@ -20,8 +20,6 @@ use Symfony\Component\Form\FormBuilderInterface;
 
 /**
  * @author Adamo Crespi <hello@aerendir.me>
- *
- * @extends AbstractType<mixed>
  */
 final class MoneyType extends AbstractType
 {
